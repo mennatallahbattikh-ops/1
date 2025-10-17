@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6RGksfI71Vq_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">أبطال الرياضيات</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="أبطال_الرياضيات_ORG">
+    <organization identifier="أبطال_الرياضيات_ORG">
+      <title>أبطال الرياضيات</title>
+      <item identifier="أبطال_الرياضيات_SCO" isvisible="true" identifierref="__6RGksfI71Vq_course_id_RES">
+        <title>أبطال الرياضيات</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6RGksfI71Vq_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5bavoYVMkPW_80.jpg" />
+      <file href="mobile/6GF7hGDuD3Y_80.jpg" />
+      <file href="mobile/6B9TMSONojm_80.jpg" />
+      <file href="mobile/6ndwy9NtWvB.png" />
+      <file href="mobile/6giP997rb2z.png" />
+      <file href="mobile/6Fj9pfmrJjv_80.jpg" />
+      <file href="mobile/5yDVC0ZNJbH.png" />
+      <file href="mobile/6qHOoRUKfSZ.png" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5cSiHqVspBy.js" />
+      <file href="html5/data/js/5ftCIfKbHH7.js" />
+      <file href="html5/data/js/5hsq5wv09Gd.js" />
+      <file href="html5/data/js/5jApvg5nZRz.js" />
+      <file href="html5/data/js/5meVv1nTDVR.js" />
+      <file href="html5/data/js/5qbwxfnfByB.js" />
+      <file href="html5/data/js/5r9jQuYHMWz.js" />
+      <file href="html5/data/js/5rDMD81xGYw.js" />
+      <file href="html5/data/js/5uJrIqb0eqm.js" />
+      <file href="html5/data/js/5v3EeudB5cO.js" />
+      <file href="html5/data/js/6aKuGls6NbO.js" />
+      <file href="html5/data/js/6cIBB1zQ6q0.js" />
+      <file href="html5/data/js/6cv7ayYzHaG.js" />
+      <file href="html5/data/js/6doarCAe0er.js" />
+      <file href="html5/data/js/6druwkzerCK.js" />
+      <file href="html5/data/js/6EGTUopAysP.js" />
+      <file href="html5/data/js/6fZnzuNimvV.js" />
+      <file href="html5/data/js/6kuoXro46B0.js" />
+      <file href="html5/data/js/6lHBtNkz5Um.js" />
+      <file href="html5/data/js/6m4mMRYU4vo.js" />
+      <file href="html5/data/js/6mzuQ9yYMOI.js" />
+      <file href="html5/data/js/6nrr7pf7XUJ.js" />
+      <file href="html5/data/js/6oNl3RaSBhc.js" />
+      <file href="html5/data/js/6SFiHdU56z3.js" />
+      <file href="html5/data/js/6UtsUsuc6QH.js" />
+      <file href="html5/data/js/6Y02JC6InsU.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
